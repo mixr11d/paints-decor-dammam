@@ -1,10 +1,10 @@
 // ========================================================
 // 1. إعدادات تتبع إعلانات قوقل وحماية الميزانية
 // ========================================================
-var G_ID = 'AW-18483137647';
-var C_L  = 'dDGACJqF_6AdEO-Yue1E';
-var W_L  = 'mAf2CJ2F_6AdEO-Yue1E';
-var F_L  = 'exEnCL6O_6AdEO-Yue1E';
+var G_ID = 'AW-18624336570';
+var C_L  = 'dNUWCI7pzc4dELql47BF';
+var W_L  = 'Qz_rCJa5zs4dELql47BF';
+var F_L  = '2gXgCO3l184dELql47BF';
 var DEV_NUMS = ['0578539687', '966578539687'];
 
 window.dataLayer = window.dataLayer || [];
